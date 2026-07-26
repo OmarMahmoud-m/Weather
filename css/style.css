@@ -1,0 +1,241 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+nav{
+  background-color: #1E202B;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: white;
+  height: 100px;
+  position: relative;
+}
+.hamburger-menu{
+  position: absolute;
+  right: 20px;
+  top: 50px;
+  display: none;
+}
+.left-nav{
+  display: flex;
+  align-items: center;
+}
+.left-nav img{
+  width: 70px;
+  margin-right: 10px;
+}
+.left-nav-text{
+  align-items: start;
+}
+.logo-header{
+  font-size: 20px;
+}
+.tagline{
+  font-size: 12px;
+}
+.right-nav ul{
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  align-items: center;
+}
+.right-nav li:first-child{
+  color: #009AD8;
+  border: solid #009AD8 3px;
+  padding: 8px 32px;
+  border-radius: 20px;
+}
+.photo-section {
+  position: relative;
+}
+.photo-section picture img {
+  width: 100%;
+  height: 350px;
+  display: block;
+  object-fit: cover;
+}
+.search-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80%;
+}
+.search-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 20px 120px 20px 25px;
+  background-color: #1A1B24;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  outline: none;
+}
+.search-btn {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  padding: 14px 30px;
+  border: none;
+  border-radius: 25px;
+  background-color: #0D99FF;
+  color: white;
+  cursor: pointer;
+}
+.main-content{
+  background-color: #1E202B;
+  display: flex;
+  justify-content: center;
+}
+.weather-data-container{
+  display: grid;
+  grid-template-columns: repeat(3,350px);
+  position: relative;
+  bottom: 80px;
+}
+.day1,
+.day2,
+.day3 {
+  display: flex;
+  flex-direction: column;
+}
+.day1-data,
+.day2-data,
+.day3-data {
+  flex: 1;
+}
+
+.day1-date,
+.day2-date,
+.day3-date{
+  color: grey;
+  padding: 10px 5px;
+}
+.day1-date{
+  display: flex;
+  justify-content: space-between;
+  background-color: #2D303D;
+}
+.day2-date{
+  text-align: center;
+  background-color: #222530;
+}
+.day3-date{
+  text-align: center;
+  background-color: #2D303D;
+}
+.day1-data,.day3-data{
+  background-color: #323544;
+}
+.day2-data{
+  background-color: #262936;
+}
+.day1-data{
+  padding: 32px 50px;
+  padding-right: 50px;
+}
+.location{
+  margin-bottom: 16px;
+  font-size: 18px;
+  color: rgb(191, 193, 200);
+}
+.day1-data h1{
+  color: white;
+  font-size: 68px;
+  margin-bottom: 24px;
+}
+.weather-desc{
+  color: #1B8ED8;
+  padding: 16px 0px;
+}
+.weather-details-container{
+  display: flex;
+  gap: 15px;
+}
+.weather-detail{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.weather-detail img{
+  width: 20px;
+}
+.weather-detail p{
+  color: grey;
+}
+.day2-data,
+.day3-data{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.day2-data h4,
+.day3-data h4{
+  color: white;
+  font-size: 24px;
+  margin: 16px 0;
+}
+.random-number{
+  color: grey;
+  font-size: 16px;
+}
+footer{
+  background-color: #262936;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+}
+
+footer form{
+  position: relative;
+  width: 70%;
+  margin-bottom: 20px;
+}
+footer input {
+  width: 100%;
+  padding: 24px 100px 24px 20px;
+  border-radius: 32px;
+  background-color: #1A1B24;
+  color: white;
+  border: none;
+}
+footer button {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #0D99FF;
+  color: white;
+  padding: 16px 24px;
+  border: none;
+  border-radius: 20px;
+}
+footer p{
+  color: gray;
+  text-align: center;
+}
+.social-links{
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.social-links a{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #1A1B24;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.3s;
+}
+.social-links a:hover{
+  background-color: #0D99FF;
+}

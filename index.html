@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather</title>
+    
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/media.css">
+  </head>
+  <body>
+    <nav>
+      <span class="hamburger-menu"><i class="fa-solid fa-bars"></i></span>
+      <div class="left-nav">
+        <img src="./images/logo@2x.png" />
+        <div class="left-nav-text">
+          <p class="logo-header">Weather</p>
+          <p class="tagline">tagline goes here</p>
+        </div>
+      </div>
+
+      <div class="right-nav">
+        <ul>
+          <li>
+            <a>Home</a>
+          </li>
+          <li>
+            <a>Live Camera</a>
+          </li>
+          <li>
+            <a>News</a>
+          </li>
+          <li>
+            <a>Photos</a>
+          </li>
+          <li>
+            <a>Contact</a>
+          </li>
+        </ul>
+      </div>
+       
+    </nav>
+
+    <main>
+      <section class="photo-section">
+        <picture>
+          <img src="./images/banner.png" />
+        </picture>
+        <form class="search-container">
+          <input
+            type="text"
+            placeholder="Find your location..."
+            class="search-input"
+            id="input-location"
+          />
+          <button type="submit" class="search-btn">Find</button>
+        </form>
+      </section>
+
+      <section class="main-content">
+        <div class="weather-data-container">
+          <div class="day1">
+            <div class="day1-date">
+              <p id="day1-day">Thursday</p>
+              <p id="day1Date">23 July</p>
+            </div>
+            <div class="day1-data">
+              <p class="location">Cairo</p>
+              <h1>39.3°C</h1>
+              <img src="" class="weather-icon1" />
+              <p class="weather-desc" id="weather-desc1">Sunny</p>
+              <div class="weather-details-container">
+                <div class="weather-detail">
+                  <img src="./images/icon-umberella@2x.png" />
+                  <p>20%</p>
+                </div>
+                <div class="weather-detail">
+                  <img src="./images/icon-wind@2x.png" />
+                  <p>18km/h</p>
+                </div>
+                <div class="weather-detail">
+                  <img src="./images/icon-compass@2x.png" />
+                  <p>East</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="day2">
+            <div class="day2-date">Friday</div>
+            <div class="day2-data">
+              <img src="" class="weather-icon2">
+              <h4 id="day2C">32.5</h4>
+              <p class="random-number" id="randomNumber1">26.4</p>
+              <p class="weather-desc" id="day2Condition">Sunny</p>
+            </div>
+          </div>
+          <div class="day3">
+            <div class="day3-date">Saturday</div>
+            <div class="day3-data">
+              <img src="" class="weather-icon3">
+              <h4 id="day3C">32.5</h4>
+              <p class="random-number" id="randomNumber3">26.4</p>
+              <p class="weather-desc" id="day3Condition">Sunny</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <form>
+        <input placeholder="Enter your email to subscribe" />
+        <button class="subscribe-btn">Subscribe</button>
+      </form>
+      <div class="social-links">
+        <a href="#">
+          <i class="fa-brands fa-facebook" style="color: rgb(255, 255, 255);"></i>
+        </a>
+        <a href="#">
+          <i class="fa-brands fa-twitter" style="color: rgb(255, 255, 255);"></i>
+        </a>
+        <a href="#">
+          <i class="fa-brands fa-google" style="color: rgb(255, 255, 255);"></i>
+        </a>
+        <a href="#">
+          <i class="fa-brands fa-pinterest" style="color: rgb(255, 255, 255);"></i>
+        </a>
+      </div>
+      <p>
+        Copyright 2014 Company name. Designed by Themezy. All rights reserved
+      </p>
+    </footer>
+    <script src="main.js"></script>
+  </body>
+</html>
